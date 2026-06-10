@@ -1,4 +1,4 @@
-# 
+# Open Source Skyvern plugins. Avec gestion de la mémoire et raisonnement automatisé — optimisé pour des performances et une efficacité maximales.
 
 
 
